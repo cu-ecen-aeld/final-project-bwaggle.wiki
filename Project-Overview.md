@@ -36,6 +36,12 @@ Buildroot and socket application source code can be found at: https://github.com
 
 Facial recognition application code can be found at: https://github.com/carolinedunn/facial_recognition (MIT License)
 
+# Group Overview
+This project will be completed individually.
+
+## Team Project members:
+Brad Waggle is the only team project member.
+
 # Schedule Page
 https://github.com/users/bwaggle/projects/1/views/1
 
