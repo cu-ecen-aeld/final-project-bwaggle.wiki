@@ -1,9 +1,7 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project implements an embedded facial recognition system on a Raspberry Pi using a USB camera. It leverages a client-server model. The clients (Raspberry Pis) send a socket message to the server over Wifi when they recognize a face. The server can also send socket messages to the client(s) for administrative tasks such as training, re-training, and testing the facial recognition model. Although beyond the scope of the current project, it could be extended to support multiple Raspberry Pi's connecting to the central server.
 
+  
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
