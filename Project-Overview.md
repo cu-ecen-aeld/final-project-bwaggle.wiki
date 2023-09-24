@@ -4,41 +4,38 @@ This project implements an embedded facial recognition system on a Raspberry Pi 
 <img src="https://github.com/cu-ecen-aeld/final-project-bwaggle/blob/master/face_recognition_block_diagram.jpg" width="500" height="500">
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+This project uses buildroot for the target build system.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The hardware platform for this project is a Raspberry Pi 3B+ connected to a Logitech webcam.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+This project leverages an open source project for the facial recognition portion of the project at the following link:
+
+https://github.com/carolinedunn/facial_recognition
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The aesdsocket application will be used for this project. It will be modified to accept custom commands over the socket connection. These commands will provide an interface to the facial recognition code.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+1. Modification of aesdsocket to accept multiple commands from the socket stream.
+2. Modification of aesdsocket to interface with a local application (i.e. facial recognition Python code)
+3. Custom Linux image (using Buildroot) with software support for:
+   * Python modules
+   * Webcam Driver
+   * Facial recognition application code
+   * Wifi networking
+4. Server side Python socket application to send commands to the Raspberry Pi.
+
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+This project is not based on previous coursework except for what was mentioned above.
 
 # Source Code Organization
-TBD: Modify the content below:
+Buildroot and socket application source code can be found at: https://github.com/cu-ecen-aeld/final-project-bwaggle
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Facial recognition application code can be found at: https://github.com/carolinedunn/facial_recognition (MIT License)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/bwaggle/projects/1/views/1
 
