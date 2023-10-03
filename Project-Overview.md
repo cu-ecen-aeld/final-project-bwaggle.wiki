@@ -32,9 +32,11 @@ The aesdsocket application will be used for this project. It will be modified to
 This project is not based on previous coursework except for what was mentioned above.
 
 # Source Code Organization
-Buildroot and socket application source code can be found at: https://github.com/cu-ecen-aeld/final-project-bwaggle
+Buildroot and socket application source code can be found at: 
+https://github.com/cu-ecen-aeld/final-project-bwaggle
 
-Facial recognition application code can be found at: https://github.com/carolinedunn/facial_recognition (MIT License)
+Facial recognition Python code can be found at:
+https://github.com/cu-ecen-aeld/final-project-bwaggle
 
 # Group Overview
 This project will be completed individually.
