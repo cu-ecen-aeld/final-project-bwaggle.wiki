@@ -47,5 +47,5 @@ This project will be completed individually.
 Brad Waggle is the only team project member.
 
 # Schedule Page
-https://github.com/users/bwaggle/projects/1/views/1
+https://github.com/users/bwaggle/projects/1/views/1?groupedBy%5BcolumnId%5D=58508554
 
