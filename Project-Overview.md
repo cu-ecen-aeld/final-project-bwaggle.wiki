@@ -29,7 +29,9 @@ The aesdsocket application will be used for this project. It will be modified to
 
 
 # Shared Material
-This project is not based on previous coursework except for what was mentioned above.
+For Buildroot configuration of OpenCV was followed:
+
+https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot
 
 # Source Code Organization
 Buildroot and socket application source code can be found at: 
