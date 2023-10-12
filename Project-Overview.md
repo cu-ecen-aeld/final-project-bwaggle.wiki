@@ -12,8 +12,8 @@ The hardware platform for this project is a Raspberry Pi 3B+ connected to a Logi
 # Open Source Projects Used
 This project leverages an open source project for the facial recognition portion of the project at the following link:
 
-https://github.com/opencv/opencv
-https://github.com/scikit-learn/scikit-learn
+* https://github.com/opencv/opencv
+* https://github.com/scikit-learn/scikit-learn
 
 # Previously Discussed Content
 The aesdsocket application will be used for this project. It will be modified to accept custom commands over the socket connection. These commands will provide an interface to the facial recognition code.
