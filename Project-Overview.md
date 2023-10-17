@@ -27,7 +27,7 @@ This project uses buildroot for the target build system.
 The hardware platform for this project is a Raspberry Pi 3B+ connected to a Logitech webcam.
 
 # Open Source Projects Used
-This project leverages an open source project for the facial recognition portion of the project at the following link:
+This project leverages a few open source projects for video processing and facial recognition:
 
 * https://github.com/opencv/opencv
 * https://github.com/scikit-learn/scikit-learn
