@@ -25,3 +25,4 @@ The most important topics I learned from this project were:
 * Search through Buildroot .config files for setting before trying to navigate menus in the GUI (i.e. make menuconfig)
 * Test as much as possible in the host environment before deploying and testing on the Raspberry Pi
 * Should have used a native C++ ML library instead of scikit-learn (too slow for real-time facial recognition on Rpi)
+* Would have been better to use a native Ubuntu install for development environment instead of Virtual Box (performance issues)
