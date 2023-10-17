@@ -1,7 +1,7 @@
 # Overview
 This project implements an embedded facial recognition system on a Raspberry Pi using a USB camera. It leverages a client-server model. The clients (Raspberry Pis) send a socket message to the server over Wifi when they recognize a face. The server can also send socket messages to the client(s) for administrative tasks such as training, re-training, and testing the facial recognition model. Although beyond the scope of the current project, it could be extended to support multiple Raspberry Pi's connecting to the central server.
 
-<img src="https://github.com/cu-ecen-aeld/final-project-bwaggle/blob/master/media/project_block_diagram.png" width="500" height="500">
+<img src="https://github.com/cu-ecen-aeld/final-project-bwaggle/blob/master/media/project_block_diagram.png" width="700" height="500">
 
 # Target Build System
 This project uses buildroot for the target build system.
