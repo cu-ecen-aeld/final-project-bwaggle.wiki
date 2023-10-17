@@ -22,6 +22,11 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
+* Buildroot configuration and deployment
+* Facial recognition using OpenCV and scikit-learn
+* Raspberry Pi architecture and capabilities
+
+Additional lessons learned:
 * Search through Buildroot .config files for setting before trying to navigate menus in the GUI (i.e. make menuconfig)
 * Test as much as possible in the host environment before deploying and testing on the Raspberry Pi
 * Should have used a native C++ ML library instead of scikit-learn (too slow for real-time facial recognition on Rpi)
