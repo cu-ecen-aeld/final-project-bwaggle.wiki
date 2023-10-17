@@ -12,7 +12,9 @@ The server acts as a centralized application for administrative tasks. These tas
 * Pushing the trained model to the Raspberry Pi(s) over a secure WiFi connection using SCP
 * Monitoring the client's live video stream and displaying recognized individuals
 
-Although beyond the scope of the current project, it could be extended to support multiple Raspberry Pi's connecting to the central server. The developer only has 1 Raspberry Pi for testing purposes.
+Although beyond the scope of the current project, it could be extended to support multiple Raspberry Pi's connecting to the central server.
+
+Note: The developer only had 1 Raspberry Pi for testing purposes.
 
 ### System Block Diagram:
 
