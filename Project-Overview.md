@@ -1,5 +1,20 @@
 # Overview
-This project implements an embedded facial recognition system on a Raspberry Pi using a USB camera. It leverages a client-server model. The clients (Raspberry Pis) send a socket message to the server over Wifi when they recognize a face. The server can also send socket messages to the client(s) for administrative tasks such as training, re-training, and testing the facial recognition model. Although beyond the scope of the current project, it could be extended to support multiple Raspberry Pi's connecting to the central server.
+This project implements an embedded facial recognition system on a Raspberry Pi using a USB camera. It leverages a client-server model.
+
+The clients (Raspberry Pis) send live video feeds from a connected USB camera to the host PC server. The frames within the video feed are marked up with a bounding box around the face and the name of the recognized person.
+
+In this architecture, the facial recognition task is distributed to each Raspberry Pi (offloading the task from the server).
+
+The server acts as a centralized application for administrative tasks. These tasks include:
+* Taking photos for training purposes
+* Training an SVM facial recognition model (using scikit-learn)
+* Testing the facial recognition model with live video from the host server's camera
+* Pushing the trained model to the Raspberry Pi(s) over a secure WiFi connection using SCP
+* Monitoring the client's live video stream and displaying recognized individuals
+
+Although beyond the scope of the current project, it could be extended to support multiple Raspberry Pi's connecting to the central server. The developer only has 1 Raspberry Pi for testing purposes.
+
+### System Block Diagram:
 
 <img src="https://github.com/cu-ecen-aeld/final-project-bwaggle/blob/master/media/project_block_diagram.png" width="900" height="500">
 
@@ -16,20 +31,21 @@ This project leverages an open source project for the facial recognition portion
 * https://github.com/scikit-learn/scikit-learn
 
 # Previously Discussed Content
-The aesdsocket application will be used for this project. It will be modified to accept custom commands over the socket connection. These commands will provide an interface to the facial recognition code.
+Use parts of the aesdsocket application to stream live video over a socket connection.
 
 # New Content
-1. Modification of aesdsocket to accept multiple commands from the socket stream.
-2. Modification of aesdsocket to interface with a local application (i.e. facial recognition Python code)
-3. Custom Linux image (using Buildroot) with software support for:
+1. Live video stream from Raspberry Pi to server
+2. Custom Linux image (using Buildroot) with software support for:
    * Python modules
    * Webcam Driver
    * Facial recognition application code
    * Wifi networking
    * Docker
-4. Server side Python application:
+3. Server side Python application:
    * Hosts application to control Raspberry Pi
-   * Sends commands to the Raspberry Pi to train facial recognition model
+   * Sends model the Raspberry Pi
+   * Accepts live video stream from Raspberry Pi over socket connection
+4. A flash.sh script that automates the task of flashing to a micro-sd card
 
 # Shared Material
 For Buildroot configuration of OpenCV was followed:
