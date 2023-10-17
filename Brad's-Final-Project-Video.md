@@ -1,22 +1,27 @@
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Brad Waggle's contribution to the AESD Final Project Facial Recognition System
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* The hardware configuration
+* All features of the Face Recognition Server Application
+    * Taking photos
+    * Training the facial recognition model
+    * Testing the model in realtime
+    * Updating a Raspberry Pi client model
+    * Monitoring the client real-time video
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Installing scikit-learn python package using Buildroot packages
+* Fixing a kernel panic bug associated with the sdcard flashing process
+* Attempting to get X11 working to share OpenCV video on the client
+* Sending live video over socket connection
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* Search through Buildroot .config files for setting before trying to navigate menus in the GUI (i.e. make menuconfig)
+* Test as much as possible in the host environment before deploying and testing on the Raspberry Pi
+* Should have used a native C++ ML library instead of scikit-learn (too slow for real-time facial recognition on Rpi)
