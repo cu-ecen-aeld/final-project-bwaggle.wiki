@@ -6,6 +6,8 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 * The hardware configuration
+    * Raspberry Pi 3B+ connected to a Logitech Webcam
+    * Keyboard mouse and monitor connected to Rpi 3B+ for development purposes
 * All features of the Face Recognition Server Application
     * Taking photos
     * Training the facial recognition model
