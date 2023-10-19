@@ -2,7 +2,7 @@
 This page provide's an overview of Brad Waggle's contribution to the AESD Final Project Facial Recognition System
 
 # Video Outline
-See <TODO: insert link to video>
+https://drive.google.com/file/d/1mHdaw6hPkR0RKAb9neBHOBBdrFPHKTA5/view?usp=share_link
 
 The video demonstrates:
 * The hardware configuration
